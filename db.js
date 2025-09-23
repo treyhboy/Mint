@@ -1,17 +1,17 @@
 const Sequelize = require('sequelize');
-
-require('dotenv').config({ path: `${process.cwd()}/.env.example` });
+const config = require('./config/config');
 
 /**
  * @description database tables using Sequelize
  */
 const db = new Sequelize({
-    host: process.env.DB_HOST,
-    username: process.env.DB_USERNAME,
-    database: process.env.DB_DATABASE,
-    password: process.env.DB_PASSWORD,
-    port: process.env.PORT,
+    host: process.env.DB_HOST || '127.0.0.1',
+    username: process.env.DB_USERNAME || 'root',
+    database: process.env.DB_DATABASE || 'mint',
+    password: process.env.DB_PASSWORD || '',
+    port: parseInt(process.env.DB_PORT || '3306', 10),
     dialect: 'mysql',
+    logging: false,
 });
 
 /**

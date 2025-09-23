@@ -33,15 +33,11 @@
     <script type="text/javascript" src="js/jquery-3.2.1.js"></script>
     <script type="text/javascript" src="superfish/superfish.js"></script>
     <script type="text/javascript" src="superfish/site.js"></script>
-    <script type="text/javascript" src="js/signup.js"></script>
-    <script
-      type="text/javascript"
-      src="https://code.jquery.com/jquery-1.12.4.js"
-    ></script>
     <script
       type="text/javascript"
       src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"
     ></script>
+    <script type="text/javascript" src="js/signup.js"></script>
     <script>
       $(function() {
           $('#datepicker').datepicker({
@@ -89,7 +85,7 @@
     </header>
     <div class="divider"></div>
 
-    <div class="signupbox">
+    <div class="signupbox" id="signup-container">
       <div>
         <h2 class="heading-two">Welcome!</h2>
       </div>
@@ -102,6 +98,7 @@
               name="first_name"
               value=""
               id="fname"
+              required
             />
             <label class="floating-label" for="fname">First Name</label>
           </div>
@@ -112,6 +109,7 @@
               name="last_name"
               value=""
               id="lname"
+              required
             />
             <label class="floating-label" for="lname">Last Name</label>
           </div>
@@ -122,6 +120,7 @@
               name="mobile"
               value=""
               id="mobile"
+              required
             />
             <label class="floating-label" for="mobile">Mobile Number</label>
           </div>
@@ -132,6 +131,7 @@
               name="email"
               value=""
               id="email"
+              required
             />
             <label class="floating-label" for="email">Email</label>
           </div>
@@ -142,6 +142,7 @@
               name="password"
               value=""
               id="pass"
+              required
             />
             <label class="floating-label" for="pass">Password</label>
           </div>
