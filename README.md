@@ -26,7 +26,26 @@ You can also use Docker to run the app. This will remove the requirement of MySQ
 docker-compose up -d
 ```
 
-Your app should now be running on [localhost:3100](http://localhost:3100/).
+Your app should now be running on [localhost:3100](http://localhost:3100/). A health check is available at `/health`.
+
+### Environment configuration
+
+Create a `.env` file (or use `.env.example`) with at least:
+
+```
+PORT=3100
+DB_HOST=localhost
+DB_USERNAME=root
+DB_PASSWORD=yourpassword
+DB_DATABASE=mint
+PRIVATE_KEY=change-me
+# Optional Google OAuth
+# GOOGLE_CLIENT_ID=
+# GOOGLE_CLIENT_SECRET=
+# GOOGLE_CALLBACK_URL=http://localhost:3100/auth/google/callback
+```
+
+If Google OAuth variables are not provided, Google login routes are disabled.
 
 ## Screenshots from the app
 
@@ -58,4 +77,4 @@ It’s free and easy to get started, and we connect to almost every Indian finan
 
 ## Contribution
 
-Some UI changes to the app would be great for going and some feature enhances.
+Some UI improvements and additional tests are welcome. See open issues.

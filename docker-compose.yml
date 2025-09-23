@@ -9,10 +9,12 @@ services:
       - /app/node_modules
     environment:
       - DB_HOST=mysql
+      - DB_PORT=3306
       - DB_USERNAME=root
       - DB_DATABASE=testdb
       - DB_PASSWORD=toor
-      - PORT=3306
+      - PRIVATE_KEY=dev-insecure-secret-change-me
+      - PORT=3100
     depends_on:
       mysql:
         condition: service_healthy

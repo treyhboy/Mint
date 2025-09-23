@@ -105,15 +105,16 @@ h2 {
 
 .signupbox input[type="text"],
 .signupbox input[type="password"] {
+  display: block;
   border: none;
   border-bottom: 1px solid black;
   background: transparent;
   outline: none;
-  height: 30px;
+  height: 40px;
   color: black;
-    font-family: "Oswald", serif;
-  font-size: 20px;
-  margin-bottom: 20px;
+  font-family: "Oswald", serif;
+  font-size: 18px;
+  margin-bottom: 28px;
 }
 
 ::placeholder {
@@ -160,6 +161,7 @@ h3 {
 .input-container {
   position: relative;
   min-height: 75px;
+  display: block;
 }
 
 .floating-label {
@@ -171,13 +173,15 @@ h3 {
 }
 
 .floating-label.active {
-  top: -10px;
+  top: -12px;
   font-size: 12px;
 }
 
 .text-input {
   padding: 5px 10px;
   min-height: 40px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .radio-button {

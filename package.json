@@ -1,9 +1,10 @@
 {
-    "name": "ftrack",
+    "name": "mint",
     "version": "1.0.0",
     "description": "",
-    "main": "index.js",
+    "main": "server.js",
     "scripts": {
+        "start": "node server.js",
         "test": "mocha __test__/**/*.test.js",
         "pre-commit": "lint-staged"
     },
@@ -20,14 +21,14 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/treyhboy/Ftrack.git"
+        "url": "git+https://github.com/treyhboy/Mint.git"
     },
     "author": "",
     "license": "ISC",
     "bugs": {
-        "url": "https://github.com/treyhboy/Ftrack/issues"
+        "url": "https://github.com/treyhboy/Mint/issues"
     },
-    "homepage": "https://github.com/treyhboy/Ftrack#readme",
+    "homepage": "https://github.com/treyhboy/Mint#readme",
     "dependencies": {
         "async": "^3.2.0",
         "bcrypt-nodejs": "0.0.3",
@@ -64,6 +65,7 @@
         "mocha": "^6.2.1",
         "passport-google-oauth": "^2.0.0",
         "prettier": "^1.16.4",
-        "sinon": "^7.5.0"
+        "sinon": "^7.5.0",
+        "supertest": "^6.3.3"
     }
 }

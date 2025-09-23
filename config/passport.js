@@ -3,6 +3,7 @@
 const passport = require('passport');
 const LocalStatergy = require('passport-local').Strategy;
 const jwt = require('jsonwebtoken');
+const config = require('./config');
 
 // Instead of typing request.body every time making use of load dash to ease the process
 
@@ -54,17 +55,15 @@ async function callback(req, email, password, done) {
         }
         const userPassword = generateHash(password);
 
+        const fullName = [req.body.firstname, req.body.lastname]
+            .filter(Boolean)
+            .join(' ')
+            .trim();
         const data = {
             email,
-
             password: userPassword,
-
-            firstname: req.body.firstname,
-
-            lastname: req.body.lastname,
-
+            name: fullName || req.body.name || null,
             mobile: req.body.mobile,
-
             username: req.body.username,
         };
 
@@ -98,7 +97,7 @@ const isValidPassword = function(userpass, password) {
 // Function used to generate the JWT token using the user object
 
 const generateSignedToken = user => {
-    user.token = jwt.sign(user, process.env.PRIVATE_KEY);
+    user.token = jwt.sign(user, config.jwtSecret);
     return user;
 };
 
